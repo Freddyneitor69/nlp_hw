@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+wordcloud
+spacy
+langdetect
+sentence-transformers
+emoji
+vaderSentiment
+gensim
+pyldavis
+umap-learn
+bertopic
